@@ -116,14 +116,23 @@ scripts/watch-dispatch.sh 01
 templates/   派单、台账、验收清单模板
 scripts/     watch-dispatch.sh、dispatch.sh、config.example.sh
 docs/        dashboard-design.md、security.md
+tools/       小工具(零依赖,各带 README)
 ```
+
+### 工具列表
+
+| 工具 | 作用 |
+|---|---|
+| [`tools/usage-board`](tools/usage-board/README.md) | 读取派单日志里最新的 `rate_limit_event`,输出 5 小时/7 天用量、重置倒计时与状态(支持 `--json`),派单前看额度 |
+
 
 ## 路线图
 
 - [ ] v1(当前):文本约定 + shell 脚本
 - [ ] 看板静态页生成器(台账 → HTML)
 - [ ] 多执行者负载分配
-- [ ] usage 查询适配器(多家工具)
+- [x] usage 看板(Claude,`tools/usage-board`)
+- [ ] usage 查询适配器(其他工具)
 - [ ] 验收自动化(清单项绑定可执行检查)
 
 ## 安全
