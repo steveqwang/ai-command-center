@@ -1,0 +1,14 @@
+# local config & secrets
+.env
+*.env
+config.local.sh
+*.key
+*.pem
+*.token
+
+# runtime state
+tasks/
+reports/
+*.log
+.watch-state/
+.DS_Store
