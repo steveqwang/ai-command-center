@@ -1,0 +1,55 @@
+{
+  "_note": "Fictional demo data.",
+  "banner": "DEMO · FICTIONAL DATA",
+  "date": "01-15",
+  "weekday": "Thu",
+  "slot": "Morning",
+  "issue": "0115-1",
+  "labels": {
+    "highlights": "Top",
+    "highlights_sub": "Top {n} to read",
+    "see": "see {ref}",
+    "translation": "EN: ",
+    "issue": "Issue",
+    "legend": "● verified   ○ single source",
+    "ok_marks": [
+      "verified"
+    ]
+  },
+  "highlights": [
+    {
+      "sec": "Tech",
+      "ref": "T1",
+      "title": "Examplelang 2.0 ships with incremental builds",
+      "line": "Cold builds **2.1×** faster; migration guide is live."
+    }
+  ],
+  "sections": [
+    {
+      "id": "T",
+      "name": "Tech",
+      "color": "#0B7A75",
+      "card": 1,
+      "sub": "2 items",
+      "items": [
+        {
+          "id": "T1",
+          "title": "Examplelang 2.0 released",
+          "line": "Incremental cache on by default; **2.1×** faster cold builds.",
+          "src": "Official blog",
+          "time": "01-15 08:00",
+          "chk": "verified"
+        },
+        {
+          "id": "T2",
+          "title": "Fictional DB adds vector index",
+          "line": "Opt-in flag; benchmarks not independently reproduced.",
+          "src": "Changelog",
+          "time": "01-14 22:30",
+          "chk": "single"
+        }
+      ]
+    }
+  ],
+  "footer": "Sources: fictional blog, fictional changelog"
+}

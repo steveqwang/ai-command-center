@@ -1,0 +1,20 @@
+{
+  "bg": "#0F1419",
+  "ink": "#E6E8EB",
+  "text": "#B8BEC7",
+  "muted": "#8A919C",
+  "line": "#232A33",
+  "line_strong": "#2F3844",
+  "ok": "#5FBF6A",
+  "warn": "#E0A030",
+  "banner_bg": "#2A2410",
+  "banner_fg": "#E0C060",
+  "palette": [
+    "#6FA0FF",
+    "#3FC4BC",
+    "#E08A3C",
+    "#E0608A",
+    "#B58AE0",
+    "#8F9AAB"
+  ]
+}

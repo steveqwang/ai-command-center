@@ -124,6 +124,7 @@ tools/       小工具(零依赖,各带 README)
 | 工具 | 作用 |
 |---|---|
 | [`tools/usage-board`](tools/usage-board/README.md) | 读取派单日志里最新的 `rate_limit_event`,输出 5 小时/7 天用量、重置倒计时与状态(支持 `--json`),派单前看额度 |
+| [`tools/daily-cards`](tools/daily-cards/README.md) | 把结构化 JSON(板块/条目/人物动态)渲染成竖版 PNG 日报图,自动分页、主题色可配;仅需 Python 标准库 + headless Chrome |
 
 
 ## 路线图
